@@ -1,0 +1,6 @@
+{
+  "type": "module",
+  "scripts": {
+    "check": "node --check frontend/script.js && node --check api/_lib/http.js && node --check api/generate-seed.js && node --check api/generate-brief.js && node --check api/refine-brief.js && node --check backend/server.mjs && node --check backend/services/generateSeed.js && node --check backend/services/generateBrief.js && node --check backend/services/refineBrief.js"
+  }
+}
